@@ -1,0 +1,22 @@
+# ===== .NET =====
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.exe
+*.dll
+
+# ===== Frontend =====
+node_modules/
+dist/
+build/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== ENV =====
+.env
